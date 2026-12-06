@@ -1,18 +1,8 @@
+# Business Advisor Chatbot
 
+A chatbot for entrepreneurs and small business owners. It walks you through things like an executive summary, market analysis and a marketing plan, remembers the conversation (older turns get summarized so the context stays short), and can search the web with Tavily. Built with FastAPI, LangGraph and LangChain.
 
-# install python version :- 3.11.9
-
-
-
-
-Here is a detailed `README.md` file with clear explanations for each part of your chatbot project:
-
----
-
-
-# 🧠 Business Advisor Chatbot (FastAPI + LangGraph)
-
-This project is a **modular, scalable chatbot** built with **FastAPI**, **LangGraph**, and **LangChain**. It supports **multi-turn conversations**, **memory summarization**, and **tool integration** (Tavily search). Designed for helping entrepreneurs and business users through structured prompts like executive summaries, market analysis, marketing strategies, and more.
+Tested with Python 3.11.9.
 
 ---
 
